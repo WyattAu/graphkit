@@ -1,10 +1,10 @@
 # graphkit
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> Typed link graph with n-hop queries for the argus intelligence platform. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [graphkit](https://docs.rs/graphkit): v?, 
+- [graphkit](https://docs.rs/graphkit): v0.1.0, Typed link graph with n-hop queries for the argus intelligence platform
 
 ## Docs
 
